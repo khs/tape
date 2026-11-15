@@ -3,7 +3,7 @@
   "name": "Idaho population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-11-08T12:28:06Z",
+  "lastUpdated": "2026-11-15T13:10:37Z",
   "points": [
     {
       "t": "1900-01-01",

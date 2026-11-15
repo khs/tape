@@ -3,7 +3,7 @@
   "name": "US median listing price (homes for sale)",
   "kind": "timeseries",
   "unit": "USD",
-  "lastUpdated": "2026-11-08T12:27:38Z",
+  "lastUpdated": "2026-11-15T13:10:14Z",
   "points": [
     {
       "t": "2016-07-01",

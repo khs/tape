@@ -3,7 +3,7 @@
   "name": "Capacity utilization: semiconductors",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-11-08T12:27:10Z",
+  "lastUpdated": "2026-11-15T13:09:46Z",
   "points": [
     {
       "t": "1972-01-01",

@@ -3,7 +3,7 @@
   "name": "Iowa population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-11-08T12:28:08Z",
+  "lastUpdated": "2026-11-15T13:10:38Z",
   "points": [
     {
       "t": "1900-01-01",

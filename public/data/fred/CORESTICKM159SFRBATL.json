@@ -3,7 +3,7 @@
   "name": "Sticky-price CPI, less food & energy (YoY)",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-11-08T12:32:20Z",
+  "lastUpdated": "2026-11-15T13:14:40Z",
   "points": [
     {
       "t": "1968-01-01",
@@ -2824,6 +2824,10 @@
     {
       "t": "2026-09-01",
       "v": 2.776528554
+    },
+    {
+      "t": "2026-10-01",
+      "v": 3.059467681
     }
   ]
 }
