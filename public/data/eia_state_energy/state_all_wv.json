@@ -3,7 +3,7 @@
   "name": "state_all_wv",
   "kind": "timeseries",
   "unit": "TWh",
-  "lastUpdated": "2026-11-08T12:56:46Z",
+  "lastUpdated": "2026-11-22T14:01:54Z",
   "points": [
     {
       "t": "2001-12-31",

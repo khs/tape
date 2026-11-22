@@ -3,7 +3,7 @@
   "name": "state_solar_hi",
   "kind": "timeseries",
   "unit": "TWh",
-  "lastUpdated": "2026-11-08T12:56:14Z",
+  "lastUpdated": "2026-11-22T13:59:59Z",
   "points": [
     {
       "t": "2008-12-31",

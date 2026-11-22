@@ -3,7 +3,7 @@
   "name": "Federal government employment in Alaska",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:11:49Z",
+  "lastUpdated": "2026-11-22T13:49:14Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1768,6 +1768,10 @@
     {
       "t": "2026-09-01",
       "v": 13400.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 13500.0
     }
   ]
 }

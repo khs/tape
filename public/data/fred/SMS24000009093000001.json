@@ -3,7 +3,7 @@
   "name": "Local government employment in Maryland",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:13:27Z",
+  "lastUpdated": "2026-11-22T13:51:30Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1767,7 +1767,11 @@
     },
     {
       "t": "2026-09-01",
-      "v": 276600.0
+      "v": 276500.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 276900.0
     }
   ]
 }

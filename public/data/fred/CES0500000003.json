@@ -3,7 +3,7 @@
   "name": "Average hourly earnings, all employees",
   "kind": "timeseries",
   "unit": "USD/hour",
-  "lastUpdated": "2026-11-15T13:10:01Z",
+  "lastUpdated": "2026-11-22T13:47:16Z",
   "points": [
     {
       "t": "2006-03-01",

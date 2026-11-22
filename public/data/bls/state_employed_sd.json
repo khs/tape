@@ -3,7 +3,7 @@
   "name": "South Dakota employment level (household survey)",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:18:33Z",
+  "lastUpdated": "2026-11-22T13:56:33Z",
   "points": [
     {
       "t": "1976-01-15",
@@ -2435,7 +2435,11 @@
     },
     {
       "t": "2026-09-15",
-      "v": 475107.0
+      "v": 475101.0
+    },
+    {
+      "t": "2026-10-15",
+      "v": 473828.0
     }
   ]
 }

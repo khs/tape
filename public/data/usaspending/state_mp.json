@@ -3,7 +3,7 @@
   "name": "Federal spending in Northern Mariana Islands",
   "kind": "timeseries",
   "unit": "USD",
-  "lastUpdated": "2026-11-15T13:21:46Z",
+  "lastUpdated": "2026-11-22T13:59:53Z",
   "points": [
     {
       "t": "2008-09-30",
@@ -79,11 +79,11 @@
     },
     {
       "t": "2026-09-30",
-      "v": 0.73642439175
+      "v": 0.73681722843
     },
     {
       "t": "2027-09-30",
-      "v": 0.15225143927
+      "v": 0.15304041384
     }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "State government employment in Michigan",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:12:46Z",
+  "lastUpdated": "2026-11-22T13:50:34Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1767,7 +1767,11 @@
     },
     {
       "t": "2026-09-01",
-      "v": 192300.0
+      "v": 192000.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 191800.0
     }
   ]
 }

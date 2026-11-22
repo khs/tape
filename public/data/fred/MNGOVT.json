@@ -3,7 +3,7 @@
   "name": "Minnesota government employment, total",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:11:22Z",
+  "lastUpdated": "2026-11-22T13:48:48Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1767,7 +1767,11 @@
     },
     {
       "t": "2026-09-01",
-      "v": 439200.0
+      "v": 441300.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 441900.0
     }
   ]
 }

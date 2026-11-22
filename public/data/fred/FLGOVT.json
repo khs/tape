@@ -3,7 +3,7 @@
   "name": "Florida government employment, total",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:11:06Z",
+  "lastUpdated": "2026-11-22T13:48:35Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1767,7 +1767,11 @@
     },
     {
       "t": "2026-09-01",
-      "v": 1141700.0
+      "v": 1143500.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 1144100.0
     }
   ]
 }

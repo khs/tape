@@ -3,7 +3,7 @@
   "name": "DC-metro median listing price (homes for sale)",
   "kind": "timeseries",
   "unit": "USD",
-  "lastUpdated": "2026-11-15T13:10:31Z",
+  "lastUpdated": "2026-11-22T13:47:48Z",
   "points": [
     {
       "t": "2016-07-01",

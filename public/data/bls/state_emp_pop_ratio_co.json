@@ -3,7 +3,7 @@
   "name": "Colorado employment-population ratio",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-11-15T13:18:32Z",
+  "lastUpdated": "2026-11-22T13:56:32Z",
   "points": [
     {
       "t": "1976-01-15",
@@ -2436,6 +2436,10 @@
     {
       "t": "2026-09-15",
       "v": 62.5
+    },
+    {
+      "t": "2026-10-15",
+      "v": 62.4
     }
   ]
 }

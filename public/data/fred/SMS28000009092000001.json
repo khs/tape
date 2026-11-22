@@ -3,7 +3,7 @@
   "name": "State government employment in Mississippi",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:12:48Z",
+  "lastUpdated": "2026-11-22T13:50:37Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1767,7 +1767,11 @@
     },
     {
       "t": "2026-09-01",
-      "v": 57500.0
+      "v": 57600.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 57900.0
     }
   ]
 }

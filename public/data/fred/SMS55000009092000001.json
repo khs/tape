@@ -3,7 +3,7 @@
   "name": "State government employment in Wisconsin",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:13:09Z",
+  "lastUpdated": "2026-11-22T13:51:07Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1767,6 +1767,10 @@
     },
     {
       "t": "2026-09-01",
+      "v": 98800.0
+    },
+    {
+      "t": "2026-10-01",
       "v": 98900.0
     }
   ]

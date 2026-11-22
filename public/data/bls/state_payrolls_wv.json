@@ -3,7 +3,7 @@
   "name": "West Virginia nonfarm payroll employment",
   "kind": "timeseries",
   "unit": "jobs",
-  "lastUpdated": "2026-11-15T13:18:32Z",
+  "lastUpdated": "2026-11-22T13:56:32Z",
   "points": [
     {
       "t": "1990-01-15",
@@ -1767,7 +1767,11 @@
     },
     {
       "t": "2026-09-15",
-      "v": 717400.0
+      "v": 716300.0
+    },
+    {
+      "t": "2026-10-15",
+      "v": 714600.0
     }
   ]
 }

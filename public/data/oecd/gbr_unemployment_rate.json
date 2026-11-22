@@ -3,7 +3,7 @@
   "name": "Unemployment rate \u2014 United Kingdom",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-11-15T13:18:38Z",
+  "lastUpdated": "2026-11-22T13:56:38Z",
   "points": [
     {
       "t": "1983-01-01",
@@ -2096,6 +2096,10 @@
     {
       "t": "2026-07-01",
       "v": 4.7
+    },
+    {
+      "t": "2026-08-01",
+      "v": 4.6
     }
   ]
 }

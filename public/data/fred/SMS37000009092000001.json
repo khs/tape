@@ -3,7 +3,7 @@
   "name": "State government employment in North Carolina",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:12:56Z",
+  "lastUpdated": "2026-11-22T13:50:49Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1767,7 +1767,11 @@
     },
     {
       "t": "2026-09-01",
-      "v": 225900.0
+      "v": 225800.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 225600.0
     }
   ]
 }

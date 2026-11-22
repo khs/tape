@@ -3,7 +3,7 @@
   "name": "state_gas_tx",
   "kind": "timeseries",
   "unit": "TWh",
-  "lastUpdated": "2026-11-08T12:56:42Z",
+  "lastUpdated": "2026-11-22T14:01:49Z",
   "points": [
     {
       "t": "2001-12-31",

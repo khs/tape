@@ -3,7 +3,7 @@
   "name": "North Dakota labor force",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:18:33Z",
+  "lastUpdated": "2026-11-22T13:56:32Z",
   "points": [
     {
       "t": "1976-01-15",
@@ -2435,7 +2435,11 @@
     },
     {
       "t": "2026-09-15",
-      "v": 430270.0
+      "v": 430249.0
+    },
+    {
+      "t": "2026-10-15",
+      "v": 430635.0
     }
   ]
 }

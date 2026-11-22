@@ -3,7 +3,7 @@
   "name": "Federal government employment in Oregon",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:12:17Z",
+  "lastUpdated": "2026-11-22T13:49:53Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1767,7 +1767,11 @@
     },
     {
       "t": "2026-09-01",
-      "v": 26400.0
+      "v": 26500.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 26800.0
     }
   ]
 }

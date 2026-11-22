@@ -3,7 +3,7 @@
   "name": "New York government employment, total",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:11:32Z",
+  "lastUpdated": "2026-11-22T13:48:55Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1767,7 +1767,11 @@
     },
     {
       "t": "2026-09-01",
-      "v": 1536400.0
+      "v": 1514800.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 1510800.0
     }
   ]
 }

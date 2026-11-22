@@ -3,7 +3,7 @@
   "name": "Local government employment in Virginia",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:13:47Z",
+  "lastUpdated": "2026-11-22T13:52:05Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1767,7 +1767,11 @@
     },
     {
       "t": "2026-09-01",
-      "v": 420600.0
+      "v": 420700.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 422000.0
     }
   ]
 }

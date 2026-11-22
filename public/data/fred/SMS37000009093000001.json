@@ -3,7 +3,7 @@
   "name": "Local government employment in North Carolina",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:13:37Z",
+  "lastUpdated": "2026-11-22T13:51:46Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1768,6 +1768,10 @@
     {
       "t": "2026-09-01",
       "v": 477100.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 477300.0
     }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "New York population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-11-15T13:10:47Z",
+  "lastUpdated": "2026-11-22T13:48:14Z",
   "points": [
     {
       "t": "1900-01-01",

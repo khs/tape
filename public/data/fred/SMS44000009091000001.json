@@ -3,7 +3,7 @@
   "name": "Federal government employment in Rhode Island",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-15T13:12:19Z",
+  "lastUpdated": "2026-11-22T13:49:55Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1767,6 +1767,10 @@
     },
     {
       "t": "2026-09-01",
+      "v": 10900.0
+    },
+    {
+      "t": "2026-10-01",
       "v": 10900.0
     }
   ]
