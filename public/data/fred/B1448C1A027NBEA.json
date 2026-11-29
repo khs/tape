@@ -3,7 +3,7 @@
   "name": "Net farm income (USDA)",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-11-22T13:47:42Z",
+  "lastUpdated": "2026-11-29T14:46:22Z",
   "points": [
     {
       "t": "1967-01-01",

@@ -3,7 +3,7 @@
   "name": "United States real GDP share of world",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-11-22T13:56:21Z",
+  "lastUpdated": "2026-11-29T14:53:25Z",
   "points": [
     {
       "t": "1960-12-31",
@@ -355,6 +355,10 @@
     },
     {
       "t": "2026-11-22",
+      "v": 23.302347254652517
+    },
+    {
+      "t": "2026-11-29",
       "v": 23.302347254652517
     }
   ]

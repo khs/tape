@@ -3,7 +3,7 @@
   "name": "US GDP (nominal)",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-11-22T13:53:35Z",
+  "lastUpdated": "2026-11-29T14:50:48Z",
   "points": [
     {
       "t": "1947-01-01",
@@ -1279,7 +1279,7 @@
     },
     {
       "t": "2026-07-01",
-      "v": 33010.036
+      "v": 33056.203
     }
   ]
 }

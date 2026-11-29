@@ -3,7 +3,7 @@
   "name": "US retail gasoline, regular grade",
   "kind": "timeseries",
   "unit": "USD/gal",
-  "lastUpdated": "2026-11-22T13:46:39Z",
+  "lastUpdated": "2026-11-29T14:45:21Z",
   "points": [
     {
       "t": "1990-08-20",
@@ -7548,6 +7548,10 @@
     {
       "t": "2026-11-16",
       "v": 3.805
+    },
+    {
+      "t": "2026-11-23",
+      "v": 3.642
     }
   ]
 }

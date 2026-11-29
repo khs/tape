@@ -3,7 +3,7 @@
   "name": "Total reserves of depository institutions",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-11-22T13:46:54Z",
+  "lastUpdated": "2026-11-29T14:45:32Z",
   "points": [
     {
       "t": "1959-01-01",
@@ -3256,6 +3256,10 @@
     {
       "t": "2026-09-01",
       "v": 2966.8
+    },
+    {
+      "t": "2026-10-01",
+      "v": 2974.0
     }
   ]
 }

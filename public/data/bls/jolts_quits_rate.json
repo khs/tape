@@ -3,7 +3,7 @@
   "name": "JOLTS: quits rate (total nonfarm)",
   "kind": "timeseries",
   "unit": "% of employment",
-  "lastUpdated": "2026-11-22T13:56:32Z",
+  "lastUpdated": "2026-11-29T14:53:37Z",
   "points": [
     {
       "t": "2000-12-15",

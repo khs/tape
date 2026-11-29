@@ -3,7 +3,7 @@
   "name": "US real GDP growth rate (annualized)",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-11-22T13:53:35Z",
+  "lastUpdated": "2026-11-29T14:50:48Z",
   "points": [
     {
       "t": "1947-04-01",
@@ -1275,7 +1275,7 @@
     },
     {
       "t": "2026-07-01",
-      "v": 3.4
+      "v": 4.3
     }
   ]
 }

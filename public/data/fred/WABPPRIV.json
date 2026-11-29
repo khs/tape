@@ -3,7 +3,7 @@
   "name": "Building permits \u2014 Washington",
   "kind": "timeseries",
   "unit": "units",
-  "lastUpdated": "2026-11-22T13:54:32Z",
+  "lastUpdated": "2026-11-29T14:51:36Z",
   "points": [
     {
       "t": "1988-01-01",
@@ -1864,6 +1864,10 @@
     {
       "t": "2026-09-01",
       "v": 2157.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 2378.0
     }
   ]
 }

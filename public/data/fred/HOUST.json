@@ -3,7 +3,7 @@
   "name": "Housing starts (new privately-owned units)",
   "kind": "timeseries",
   "unit": "starts",
-  "lastUpdated": "2026-11-22T13:46:47Z",
+  "lastUpdated": "2026-11-29T14:45:28Z",
   "points": [
     {
       "t": "1959-01-01",

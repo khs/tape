@@ -3,7 +3,7 @@
   "name": "Federal government current expenditures",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-11-22T13:47:01Z",
+  "lastUpdated": "2026-11-29T14:45:39Z",
   "points": [
     {
       "t": "1947-01-01",
@@ -1279,7 +1279,7 @@
     },
     {
       "t": "2026-07-01",
-      "v": 7907.44
+      "v": 7903.978
     }
   ]
 }

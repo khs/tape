@@ -3,7 +3,7 @@
   "name": "Federal Social Security benefits (NIPA)",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-11-22T13:47:21Z",
+  "lastUpdated": "2026-11-29T14:45:58Z",
   "points": [
     {
       "t": "1947-01-01",
@@ -1279,7 +1279,7 @@
     },
     {
       "t": "2026-07-01",
-      "v": 1658.906
+      "v": 1658.613
     }
   ]
 }

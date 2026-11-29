@@ -3,7 +3,7 @@
   "name": "Building permits \u2014 Arizona",
   "kind": "timeseries",
   "unit": "units",
-  "lastUpdated": "2026-11-22T13:53:55Z",
+  "lastUpdated": "2026-11-29T14:51:03Z",
   "points": [
     {
       "t": "1988-01-01",
@@ -1864,6 +1864,10 @@
     {
       "t": "2026-09-01",
       "v": 2107.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 2897.0
     }
   ]
 }

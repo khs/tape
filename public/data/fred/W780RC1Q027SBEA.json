@@ -3,7 +3,7 @@
   "name": "Federal receipts: contributions for social insurance (payroll taxes)",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-11-22T13:46:34Z",
+  "lastUpdated": "2026-11-29T14:45:16Z",
   "points": [
     {
       "t": "1947-01-01",
@@ -1275,11 +1275,11 @@
     },
     {
       "t": "2026-04-01",
-      "v": 2061.756
+      "v": 2057.914
     },
     {
       "t": "2026-07-01",
-      "v": 2078.062
+      "v": 2073.889
     }
   ]
 }

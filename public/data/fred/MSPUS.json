@@ -3,7 +3,7 @@
   "name": "Median sales price of houses sold",
   "kind": "timeseries",
   "unit": "USD",
-  "lastUpdated": "2026-11-22T13:46:49Z",
+  "lastUpdated": "2026-11-29T14:45:29Z",
   "points": [
     {
       "t": "1963-01-01",

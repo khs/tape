@@ -3,7 +3,7 @@
   "name": "state_all_ak",
   "kind": "timeseries",
   "unit": "TWh",
-  "lastUpdated": "2026-11-22T13:59:55Z",
+  "lastUpdated": "2026-11-29T14:57:18Z",
   "points": [
     {
       "t": "2001-12-31",

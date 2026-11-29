@@ -3,7 +3,7 @@
   "name": "Federal spending in American Samoa",
   "kind": "timeseries",
   "unit": "USD",
-  "lastUpdated": "2026-11-22T13:59:53Z",
+  "lastUpdated": "2026-11-29T14:57:17Z",
   "points": [
     {
       "t": "2008-09-30",
@@ -79,7 +79,7 @@
     },
     {
       "t": "2026-09-30",
-      "v": 0.48446813231
+      "v": 0.48801610831000003
     },
     {
       "t": "2027-09-30",

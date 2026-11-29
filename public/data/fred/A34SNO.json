@@ -3,7 +3,7 @@
   "name": "New orders: computers + electronic products",
   "kind": "timeseries",
   "unit": "millions USD",
-  "lastUpdated": "2026-11-22T13:47:00Z",
+  "lastUpdated": "2026-11-29T14:45:38Z",
   "points": [
     {
       "t": "1992-02-01",
@@ -1667,7 +1667,11 @@
     },
     {
       "t": "2026-09-01",
-      "v": 31266.0
+      "v": 31220.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 31189.0
     }
   ]
 }

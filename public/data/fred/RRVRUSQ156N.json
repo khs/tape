@@ -3,7 +3,7 @@
   "name": "US rental vacancy rate",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-11-22T13:47:26Z",
+  "lastUpdated": "2026-11-29T14:46:04Z",
   "points": [
     {
       "t": "1956-01-01",
