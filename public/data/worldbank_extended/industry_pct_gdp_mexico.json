@@ -3,7 +3,7 @@
   "name": "Industry (incl. construction) value-added (% of GDP) \u2014 Mexico",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-11-01T17:23:20Z",
+  "lastUpdated": "2026-12-02T06:44:08Z",
   "points": [
     {
       "t": "1965-12-31",
@@ -259,6 +259,10 @@
     },
     {
       "t": "2026-11-01",
+      "v": 30.5634109273061
+    },
+    {
+      "t": "2026-12-02",
       "v": 30.5634109273061
     }
   ]

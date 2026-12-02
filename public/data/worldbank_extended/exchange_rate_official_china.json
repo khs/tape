@@ -3,7 +3,7 @@
   "name": "Official exchange rate (LCU per USD) \u2014 China",
   "kind": "timeseries",
   "unit": "local currency per USD",
-  "lastUpdated": "2026-11-01T17:18:52Z",
+  "lastUpdated": "2026-12-02T06:40:49Z",
   "points": [
     {
       "t": "1960-12-31",
@@ -287,6 +287,10 @@
     },
     {
       "t": "2026-11-01",
+      "v": 7.18984737402171
+    },
+    {
+      "t": "2026-12-02",
       "v": 7.18984737402171
     }
   ]

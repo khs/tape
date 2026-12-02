@@ -3,7 +3,7 @@
   "name": "GDP (current USD) \u2014 East Asia and Pacific",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-11-01T17:18:59Z",
+  "lastUpdated": "2026-12-02T06:40:53Z",
   "points": [
     {
       "t": "1960-12-31",
@@ -283,6 +283,10 @@
     },
     {
       "t": "2026-11-01",
+      "v": 33656.9805972083
+    },
+    {
+      "t": "2026-12-02",
       "v": 33656.9805972083
     }
   ]

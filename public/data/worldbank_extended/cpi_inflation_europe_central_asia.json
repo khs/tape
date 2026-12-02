@@ -3,7 +3,7 @@
   "name": "CPI inflation, annual % \u2014 Europe and Central Asia",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-11-01T17:19:02Z",
+  "lastUpdated": "2026-12-02T06:40:58Z",
   "points": [
     {
       "t": "1992-12-31",
@@ -147,6 +147,10 @@
     },
     {
       "t": "2026-11-01",
+      "v": 3.74577316751945
+    },
+    {
+      "t": "2026-12-02",
       "v": 3.74577316751945
     }
   ]

@@ -3,7 +3,7 @@
   "name": "Transit ridership \u2014 Atlantic City-Hammonton, NJ",
   "kind": "timeseries",
   "unit": "trips",
-  "lastUpdated": "2026-11-01T17:29:47Z",
+  "lastUpdated": "2026-12-02T06:48:11Z",
   "points": [
     {
       "t": "2011-01-01",
@@ -755,7 +755,15 @@
     },
     {
       "t": "2026-08-01",
-      "v": 146518.0
+      "v": 146454.0
+    },
+    {
+      "t": "2026-09-01",
+      "v": 81806.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 80465.0
     }
   ]
 }

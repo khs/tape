@@ -3,7 +3,7 @@
   "name": "GDP per capita (current USD) \u2014 Middle East and North Africa",
   "kind": "timeseries",
   "unit": "USD",
-  "lastUpdated": "2026-11-01T17:19:00Z",
+  "lastUpdated": "2026-12-02T06:40:55Z",
   "points": [
     {
       "t": "1960-12-31",
@@ -287,6 +287,10 @@
     },
     {
       "t": "2026-11-01",
+      "v": 6202.19002141299
+    },
+    {
+      "t": "2026-12-02",
       "v": 6202.19002141299
     }
   ]
