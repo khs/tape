@@ -3,7 +3,7 @@
   "name": "Wyoming population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-11-29T14:47:08Z",
+  "lastUpdated": "2026-12-06T14:55:04Z",
   "points": [
     {
       "t": "1900-01-01",

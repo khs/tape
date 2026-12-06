@@ -3,7 +3,7 @@
   "name": "U-6 unemployment rate (broader)",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-11-29T14:45:46Z",
+  "lastUpdated": "2026-12-06T14:53:53Z",
   "points": [
     {
       "t": "1994-01-01",
@@ -1576,6 +1576,10 @@
     {
       "t": "2026-10-01",
       "v": 7.9
+    },
+    {
+      "t": "2026-11-01",
+      "v": 7.5
     }
   ]
 }

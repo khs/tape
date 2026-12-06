@@ -3,7 +3,7 @@
   "name": "Unemployment level",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-11-29T14:50:56Z",
+  "lastUpdated": "2026-12-06T15:01:06Z",
   "points": [
     {
       "t": "1948-01-01",
@@ -3784,6 +3784,10 @@
     {
       "t": "2026-10-01",
       "v": 7068000.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 6868000.0
     }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Job openings (JOLTS, total nonfarm)",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-11-29T14:45:47Z",
+  "lastUpdated": "2026-12-06T14:53:56Z",
   "points": [
     {
       "t": "2000-12-01",
@@ -1243,7 +1243,11 @@
     },
     {
       "t": "2026-09-01",
-      "v": 7523000.0
+      "v": 7525000.0
+    },
+    {
+      "t": "2026-10-01",
+      "v": 7739000.0
     }
   ]
 }

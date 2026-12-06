@@ -3,7 +3,7 @@
   "name": "Labor force participation rate, men",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-11-29T14:45:19Z",
+  "lastUpdated": "2026-12-06T14:53:21Z",
   "points": [
     {
       "t": "1948-01-01",
@@ -3784,6 +3784,10 @@
     {
       "t": "2026-10-01",
       "v": 67.3
+    },
+    {
+      "t": "2026-11-01",
+      "v": 67.2
     }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Washington population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-11-29T14:47:05Z",
+  "lastUpdated": "2026-12-06T14:55:01Z",
   "points": [
     {
       "t": "1900-01-01",

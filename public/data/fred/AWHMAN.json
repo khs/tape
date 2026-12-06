@@ -3,7 +3,7 @@
   "name": "Average weekly hours, manufacturing",
   "kind": "timeseries",
   "unit": "hours",
-  "lastUpdated": "2026-11-29T14:46:13Z",
+  "lastUpdated": "2026-12-06T14:54:16Z",
   "points": [
     {
       "t": "1939-01-01",
@@ -4219,7 +4219,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 41.8
+      "v": 41.9
+    },
+    {
+      "t": "2026-11-01",
+      "v": 41.9
     }
   ]
 }

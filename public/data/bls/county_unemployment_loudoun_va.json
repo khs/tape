@@ -3,7 +3,7 @@
   "name": "Loudoun County, VA \u2014 unemployment rate",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-11-29T14:53:37Z",
+  "lastUpdated": "2026-12-06T15:05:43Z",
   "points": [
     {
       "t": "1990-01-15",
@@ -1764,6 +1764,10 @@
     {
       "t": "2026-09-15",
       "v": 3.4
+    },
+    {
+      "t": "2026-10-15",
+      "v": 3.3
     }
   ]
 }

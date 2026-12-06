@@ -3,7 +3,7 @@
   "name": "US industrial production",
   "kind": "timeseries",
   "unit": "index (2017=100)",
-  "lastUpdated": "2026-11-29T14:45:21Z",
+  "lastUpdated": "2026-12-06T14:53:22Z",
   "points": [
     {
       "t": "1919-01-01",

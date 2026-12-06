@@ -3,7 +3,7 @@
   "name": "Federal spending in Delaware",
   "kind": "timeseries",
   "unit": "USD",
-  "lastUpdated": "2026-11-29T14:57:17Z",
+  "lastUpdated": "2026-12-06T15:10:42Z",
   "points": [
     {
       "t": "2008-09-30",
@@ -83,7 +83,7 @@
     },
     {
       "t": "2027-09-30",
-      "v": 1.22503274132
+      "v": 1.2761896586700001
     }
   ]
 }

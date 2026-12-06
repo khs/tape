@@ -3,7 +3,7 @@
   "name": "Michigan population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-11-29T14:46:46Z",
+  "lastUpdated": "2026-12-06T14:54:45Z",
   "points": [
     {
       "t": "1900-01-01",
