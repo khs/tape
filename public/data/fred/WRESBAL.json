@@ -3,7 +3,7 @@
   "name": "Reserve balances with Federal Reserve Banks",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-12-06T14:53:39Z",
+  "lastUpdated": "2026-12-13T20:44:14Z",
   "points": [
     {
       "t": "2002-12-18",
@@ -5008,6 +5008,10 @@
     {
       "t": "2026-12-02",
       "v": 2905.422
+    },
+    {
+      "t": "2026-12-09",
+      "v": 2992.295
     }
   ]
 }

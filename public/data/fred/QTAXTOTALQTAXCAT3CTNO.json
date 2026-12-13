@@ -3,7 +3,7 @@
   "name": "State + local total tax collections, Connecticut",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-06T15:00:08Z",
+  "lastUpdated": "2026-12-13T21:41:56Z",
   "points": [
     {
       "t": "1994-01-01",
@@ -523,7 +523,11 @@
     },
     {
       "t": "2026-04-01",
-      "v": 10281000.0
+      "v": 10593000.0
+    },
+    {
+      "t": "2026-07-01",
+      "v": 3796000.0
     }
   ]
 }

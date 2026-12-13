@@ -3,7 +3,7 @@
   "name": "Sahm rule recession indicator (real-time)",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-12-06T14:54:14Z",
+  "lastUpdated": "2026-12-13T20:53:50Z",
   "points": [
     {
       "t": "1959-12-01",

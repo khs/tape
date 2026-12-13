@@ -3,7 +3,7 @@
   "name": "State + local total tax collections, Iowa",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-06T15:00:19Z",
+  "lastUpdated": "2026-12-13T21:43:23Z",
   "points": [
     {
       "t": "1994-01-01",
@@ -523,7 +523,11 @@
     },
     {
       "t": "2026-04-01",
-      "v": 4274000.0
+      "v": 3988000.0
+    },
+    {
+      "t": "2026-07-01",
+      "v": 2197000.0
     }
   ]
 }

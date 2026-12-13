@@ -3,7 +3,7 @@
   "name": "Montana population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-06T14:54:47Z",
+  "lastUpdated": "2026-12-13T21:02:17Z",
   "points": [
     {
       "t": "1900-01-01",

@@ -3,7 +3,7 @@
   "name": "15-year fixed mortgage rate",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-12-06T14:54:02Z",
+  "lastUpdated": "2026-12-13T20:49:45Z",
   "points": [
     {
       "t": "1991-08-30",
@@ -7368,6 +7368,10 @@
     {
       "t": "2026-12-03",
       "v": 6.5
+    },
+    {
+      "t": "2026-12-10",
+      "v": 6.51
     }
   ]
 }

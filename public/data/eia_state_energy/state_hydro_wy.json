@@ -3,7 +3,7 @@
   "name": "state_hydro_wy",
   "kind": "timeseries",
   "unit": "TWh",
-  "lastUpdated": "2026-12-06T15:11:11Z",
+  "lastUpdated": "2026-12-13T22:17:00Z",
   "points": [
     {
       "t": "2001-12-31",

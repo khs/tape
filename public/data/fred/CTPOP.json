@@ -3,7 +3,7 @@
   "name": "Connecticut population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-06T14:54:34Z",
+  "lastUpdated": "2026-12-13T20:58:55Z",
   "points": [
     {
       "t": "1900-01-01",

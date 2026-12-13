@@ -3,7 +3,7 @@
   "name": "state_solar_nh",
   "kind": "timeseries",
   "unit": "TWh",
-  "lastUpdated": "2026-12-06T15:10:59Z",
+  "lastUpdated": "2026-12-13T22:16:49Z",
   "points": [
     {
       "t": "2020-12-31",

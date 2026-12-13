@@ -3,7 +3,7 @@
   "name": "Monetary base",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-12-06T14:53:38Z",
+  "lastUpdated": "2026-12-13T20:43:56Z",
   "points": [
     {
       "t": "1959-01-01",

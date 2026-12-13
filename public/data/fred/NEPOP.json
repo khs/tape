@@ -3,7 +3,7 @@
   "name": "Nebraska population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-06T14:54:48Z",
+  "lastUpdated": "2026-12-13T21:02:28Z",
   "points": [
     {
       "t": "1900-01-01",

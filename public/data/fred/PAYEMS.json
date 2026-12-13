@@ -3,7 +3,7 @@
   "name": "Nonfarm payrolls",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-06T14:53:30Z",
+  "lastUpdated": "2026-12-13T20:41:17Z",
   "points": [
     {
       "t": "1939-01-01",

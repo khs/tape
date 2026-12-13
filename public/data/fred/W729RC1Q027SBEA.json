@@ -3,7 +3,7 @@
   "name": "Federal Medicaid benefits (NIPA)",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-12-06T14:54:06Z",
+  "lastUpdated": "2026-12-13T20:51:17Z",
   "points": [
     {
       "t": "1966-01-01",

@@ -3,7 +3,7 @@
   "name": "GDP price deflator",
   "kind": "timeseries",
   "unit": "index (2017=100)",
-  "lastUpdated": "2026-12-06T14:54:13Z",
+  "lastUpdated": "2026-12-13T20:53:31Z",
   "points": [
     {
       "t": "1947-01-01",

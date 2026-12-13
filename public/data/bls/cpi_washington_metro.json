@@ -3,7 +3,7 @@
   "name": "CPI: Washington-Arlington-Alexandria metro (all items)",
   "kind": "timeseries",
   "unit": "index 1982-84=100",
-  "lastUpdated": "2026-12-06T15:05:42Z",
+  "lastUpdated": "2026-12-13T22:11:45Z",
   "points": [
     {
       "t": "1947-01-15",
@@ -1688,6 +1688,10 @@
     {
       "t": "2026-09-15",
       "v": 338.73
+    },
+    {
+      "t": "2026-11-15",
+      "v": 340.121
     }
   ]
 }

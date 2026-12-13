@@ -3,7 +3,7 @@
   "name": "Maryland population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-06T14:54:43Z",
+  "lastUpdated": "2026-12-13T21:01:18Z",
   "points": [
     {
       "t": "1900-01-01",

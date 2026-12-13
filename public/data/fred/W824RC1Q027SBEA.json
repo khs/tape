@@ -3,7 +3,7 @@
   "name": "Federal Medicare benefits (NIPA)",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-12-06T14:54:05Z",
+  "lastUpdated": "2026-12-13T20:51:06Z",
   "points": [
     {
       "t": "1966-07-01",

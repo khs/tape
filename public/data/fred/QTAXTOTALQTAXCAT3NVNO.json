@@ -3,7 +3,7 @@
   "name": "State + local total tax collections, Nevada",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-06T15:00:33Z",
+  "lastUpdated": "2026-12-13T21:45:37Z",
   "points": [
     {
       "t": "1994-01-01",
@@ -523,7 +523,11 @@
     },
     {
       "t": "2026-04-01",
-      "v": 7505000.0
+      "v": 7500000.0
+    },
+    {
+      "t": "2026-07-01",
+      "v": 1735000.0
     }
   ]
 }

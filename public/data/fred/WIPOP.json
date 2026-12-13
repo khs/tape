@@ -3,7 +3,7 @@
   "name": "Wisconsin population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-06T14:55:03Z",
+  "lastUpdated": "2026-12-13T21:06:09Z",
   "points": [
     {
       "t": "1900-01-01",

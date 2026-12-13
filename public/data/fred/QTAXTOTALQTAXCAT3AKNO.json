@@ -3,7 +3,7 @@
   "name": "State + local total tax collections, Alaska",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-06T14:59:59Z",
+  "lastUpdated": "2026-12-13T21:41:03Z",
   "points": [
     {
       "t": "1994-01-01",
@@ -519,11 +519,15 @@
     },
     {
       "t": "2026-01-01",
-      "v": 191000.0
+      "v": 190000.0
     },
     {
       "t": "2026-04-01",
       "v": 934000.0
+    },
+    {
+      "t": "2026-07-01",
+      "v": 770000.0
     }
   ]
 }

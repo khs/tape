@@ -3,7 +3,7 @@
   "name": "Average hourly earnings (production & nonsupervisory)",
   "kind": "timeseries",
   "unit": "USD/hour",
-  "lastUpdated": "2026-12-06T14:53:31Z",
+  "lastUpdated": "2026-12-13T20:41:35Z",
   "points": [
     {
       "t": "1964-01-01",

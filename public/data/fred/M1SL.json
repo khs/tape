@@ -3,7 +3,7 @@
   "name": "M1 money supply",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-12-06T15:01:07Z",
+  "lastUpdated": "2026-12-13T21:52:04Z",
   "points": [
     {
       "t": "1959-01-01",

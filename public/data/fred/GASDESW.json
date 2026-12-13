@@ -3,7 +3,7 @@
   "name": "US retail diesel",
   "kind": "timeseries",
   "unit": "USD/gal",
-  "lastUpdated": "2026-12-06T14:53:23Z",
+  "lastUpdated": "2026-12-13T20:39:21Z",
   "points": [
     {
       "t": "1994-03-21",
@@ -6832,6 +6832,10 @@
     {
       "t": "2026-11-30",
       "v": 5.474
+    },
+    {
+      "t": "2026-12-07",
+      "v": 5.286
     }
   ]
 }

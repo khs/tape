@@ -3,7 +3,7 @@
   "name": "FHFA purchase-only HPI, national (SA)",
   "kind": "timeseries",
   "unit": "index",
-  "lastUpdated": "2026-12-06T14:53:32Z",
+  "lastUpdated": "2026-12-13T20:42:13Z",
   "points": [
     {
       "t": "1991-01-01",

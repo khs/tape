@@ -3,7 +3,7 @@
   "name": "FHFA all-transactions HPI, national",
   "kind": "timeseries",
   "unit": "index",
-  "lastUpdated": "2026-12-06T14:53:32Z",
+  "lastUpdated": "2026-12-13T20:42:04Z",
   "points": [
     {
       "t": "1975-01-01",

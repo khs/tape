@@ -3,7 +3,7 @@
   "name": "Producer Price Index, all commodities",
   "kind": "timeseries",
   "unit": "index (1982=100)",
-  "lastUpdated": "2026-12-06T14:53:29Z",
+  "lastUpdated": "2026-12-13T20:40:59Z",
   "points": [
     {
       "t": "1913-01-01",

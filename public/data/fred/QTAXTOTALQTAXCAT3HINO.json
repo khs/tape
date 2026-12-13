@@ -3,7 +3,7 @@
   "name": "State + local total tax collections, Hawaii",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-06T15:00:15Z",
+  "lastUpdated": "2026-12-13T21:42:42Z",
   "points": [
     {
       "t": "1994-01-01",
@@ -524,6 +524,10 @@
     {
       "t": "2026-04-01",
       "v": 3125000.0
+    },
+    {
+      "t": "2026-07-01",
+      "v": 2893000.0
     }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Vermont population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-06T14:55:00Z",
+  "lastUpdated": "2026-12-13T21:05:31Z",
   "points": [
     {
       "t": "1900-01-01",

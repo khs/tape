@@ -3,7 +3,7 @@
   "name": "Hawaii population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-06T14:54:37Z",
+  "lastUpdated": "2026-12-13T20:59:48Z",
   "points": [
     {
       "t": "1950-01-01",
