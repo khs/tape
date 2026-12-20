@@ -3,7 +3,7 @@
   "name": "JOLTS quits rate",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-12-13T20:43:17Z",
+  "lastUpdated": "2026-12-20T11:29:41Z",
   "points": [
     {
       "t": "2000-12-01",

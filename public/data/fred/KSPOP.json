@@ -3,7 +3,7 @@
   "name": "Kansas population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-13T21:00:40Z",
+  "lastUpdated": "2026-12-20T11:46:39Z",
   "points": [
     {
       "t": "1900-01-01",

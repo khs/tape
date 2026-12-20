@@ -3,7 +3,7 @@
   "name": "Alabama population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-13T20:57:58Z",
+  "lastUpdated": "2026-12-20T11:44:04Z",
   "points": [
     {
       "t": "1900-01-01",

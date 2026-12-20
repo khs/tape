@@ -3,7 +3,7 @@
   "name": "Personal income",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-12-13T20:42:45Z",
+  "lastUpdated": "2026-12-20T11:29:10Z",
   "points": [
     {
       "t": "1959-01-01",

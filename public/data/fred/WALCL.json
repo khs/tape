@@ -3,7 +3,7 @@
   "name": "Fed total assets (balance sheet)",
   "kind": "timeseries",
   "unit": "millions USD",
-  "lastUpdated": "2026-12-13T20:43:45Z",
+  "lastUpdated": "2026-12-20T11:30:09Z",
   "points": [
     {
       "t": "2002-12-18",

@@ -3,7 +3,7 @@
   "name": "Alaska unemployment rate",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-12-13T22:11:45Z",
+  "lastUpdated": "2026-12-20T12:53:43Z",
   "points": [
     {
       "t": "1976-01-15",
@@ -2439,6 +2439,10 @@
     },
     {
       "t": "2026-10-15",
+      "v": 4.3
+    },
+    {
+      "t": "2026-11-15",
       "v": 4.3
     }
   ]

@@ -3,7 +3,7 @@
   "name": "state_all_ca",
   "kind": "timeseries",
   "unit": "TWh",
-  "lastUpdated": "2026-12-13T22:16:37Z",
+  "lastUpdated": "2026-12-20T12:58:10Z",
   "points": [
     {
       "t": "2001-12-31",

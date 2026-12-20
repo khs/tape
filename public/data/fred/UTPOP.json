@@ -3,7 +3,7 @@
   "name": "Utah population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-13T21:05:20Z",
+  "lastUpdated": "2026-12-20T11:51:04Z",
   "points": [
     {
       "t": "1900-01-01",

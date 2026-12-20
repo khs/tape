@@ -3,7 +3,7 @@
   "name": "CPI: Energy",
   "kind": "timeseries",
   "unit": "index (1982-84=100)",
-  "lastUpdated": "2026-12-13T20:53:14Z",
+  "lastUpdated": "2026-12-20T11:39:32Z",
   "points": [
     {
       "t": "1957-01-01",

@@ -3,7 +3,7 @@
   "name": "state_solar_ok",
   "kind": "timeseries",
   "unit": "TWh",
-  "lastUpdated": "2026-12-13T22:16:53Z",
+  "lastUpdated": "2026-12-20T12:58:29Z",
   "points": [
     {
       "t": "2015-12-31",

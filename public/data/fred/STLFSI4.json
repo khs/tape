@@ -3,7 +3,7 @@
   "name": "St. Louis Fed Financial Stress Index",
   "kind": "timeseries",
   "unit": "index (z-score)",
-  "lastUpdated": "2026-12-13T20:54:09Z",
+  "lastUpdated": "2026-12-20T11:40:29Z",
   "points": [
     {
       "t": "1993-12-31",

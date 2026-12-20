@@ -3,7 +3,7 @@
   "name": "Producer Price Index, final demand",
   "kind": "timeseries",
   "unit": "index (Nov 2009=100)",
-  "lastUpdated": "2026-12-13T20:41:07Z",
+  "lastUpdated": "2026-12-20T11:27:39Z",
   "points": [
     {
       "t": "2009-11-01",

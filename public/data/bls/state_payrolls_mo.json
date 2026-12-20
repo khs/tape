@@ -3,7 +3,7 @@
   "name": "Missouri nonfarm payroll employment",
   "kind": "timeseries",
   "unit": "jobs",
-  "lastUpdated": "2026-12-13T22:11:45Z",
+  "lastUpdated": "2026-12-20T12:53:43Z",
   "points": [
     {
       "t": "1990-01-15",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-15",
-      "v": 3015900.0
+      "v": 3016300.0
+    },
+    {
+      "t": "2026-11-15",
+      "v": 3012900.0
     }
   ]
 }

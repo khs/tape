@@ -3,7 +3,7 @@
   "name": "Federal interest payments",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-12-13T20:51:48Z",
+  "lastUpdated": "2026-12-20T11:38:04Z",
   "points": [
     {
       "t": "1947-01-01",

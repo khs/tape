@@ -3,7 +3,7 @@
   "name": "District of Columbia nonfarm payroll employment",
   "kind": "timeseries",
   "unit": "jobs",
-  "lastUpdated": "2026-12-13T22:11:45Z",
+  "lastUpdated": "2026-12-20T12:53:43Z",
   "points": [
     {
       "t": "1990-01-15",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-15",
-      "v": 719500.0
+      "v": 719400.0
+    },
+    {
+      "t": "2026-11-15",
+      "v": 717800.0
     }
   ]
 }

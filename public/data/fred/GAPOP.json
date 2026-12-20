@@ -3,7 +3,7 @@
   "name": "Georgia population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-13T20:59:39Z",
+  "lastUpdated": "2026-12-20T11:45:42Z",
   "points": [
     {
       "t": "1900-01-01",

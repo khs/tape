@@ -3,7 +3,7 @@
   "name": "Kentucky population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-13T21:00:50Z",
+  "lastUpdated": "2026-12-20T11:46:49Z",
   "points": [
     {
       "t": "1900-01-01",

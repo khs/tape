@@ -3,7 +3,7 @@
   "name": "Indiana population",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-13T21:00:20Z",
+  "lastUpdated": "2026-12-20T11:46:20Z",
   "points": [
     {
       "t": "1900-01-01",

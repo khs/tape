@@ -3,7 +3,7 @@
   "name": "US population (quarterly, mid-period)",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-13T20:38:54Z",
+  "lastUpdated": "2026-12-20T11:25:31Z",
   "points": [
     {
       "t": "1947-01-01",

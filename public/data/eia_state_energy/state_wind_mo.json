@@ -3,7 +3,7 @@
   "name": "state_wind_mo",
   "kind": "timeseries",
   "unit": "TWh",
-  "lastUpdated": "2026-12-13T22:16:47Z",
+  "lastUpdated": "2026-12-20T12:58:23Z",
   "points": [
     {
       "t": "2008-12-31",

@@ -3,7 +3,7 @@
   "name": "FHFA all-transactions HPI, District of Columbia",
   "kind": "timeseries",
   "unit": "index",
-  "lastUpdated": "2026-12-13T20:57:10Z",
+  "lastUpdated": "2026-12-20T11:43:18Z",
   "points": [
     {
       "t": "1975-01-01",
