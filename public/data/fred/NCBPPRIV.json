@@ -3,7 +3,7 @@
   "name": "Building permits \u2014 North Carolina",
   "kind": "timeseries",
   "unit": "units",
-  "lastUpdated": "2026-12-20T12:41:33Z",
+  "lastUpdated": "2026-12-27T12:43:14Z",
   "points": [
     {
       "t": "1988-01-01",
@@ -1868,6 +1868,10 @@
     {
       "t": "2026-10-01",
       "v": 7216.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 5221.0
     }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Federal government employment in Kansas",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:02:57Z",
+  "lastUpdated": "2026-12-27T12:32:04Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 24100.0
+      "v": 24000.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 24000.0
     }
   ]
 }

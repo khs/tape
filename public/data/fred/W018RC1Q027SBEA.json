@@ -3,7 +3,7 @@
   "name": "Federal government total receipts",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-12-20T11:24:17Z",
+  "lastUpdated": "2026-12-27T12:21:27Z",
   "points": [
     {
       "t": "1947-01-01",
@@ -1279,7 +1279,7 @@
     },
     {
       "t": "2026-07-01",
-      "v": 6143.818
+      "v": 6147.904
     }
   ]
 }

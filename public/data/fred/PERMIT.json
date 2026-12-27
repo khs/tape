@@ -3,7 +3,7 @@
   "name": "Building permits (new private housing)",
   "kind": "timeseries",
   "unit": "permits",
-  "lastUpdated": "2026-12-20T11:34:20Z",
+  "lastUpdated": "2026-12-27T12:24:08Z",
   "points": [
     {
       "t": "1960-01-01",
@@ -3212,6 +3212,10 @@
     {
       "t": "2026-10-01",
       "v": 1297000.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 1214000.0
     }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "US real GDP (chained 2017 dollars)",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-12-20T11:24:06Z",
+  "lastUpdated": "2026-12-27T12:21:26Z",
   "points": [
     {
       "t": "1947-01-01",
@@ -1279,7 +1279,7 @@
     },
     {
       "t": "2026-07-01",
-      "v": 24665.201
+      "v": 24663.36
     }
   ]
 }

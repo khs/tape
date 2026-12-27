@@ -3,7 +3,7 @@
   "name": "Federal government employment in Missouri",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:04:19Z",
+  "lastUpdated": "2026-12-27T12:32:31Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 50600.0
+      "v": 50500.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 50400.0
     }
   ]
 }

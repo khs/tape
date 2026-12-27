@@ -3,7 +3,7 @@
   "name": "Federal government employment in Massachusetts",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:03:41Z",
+  "lastUpdated": "2026-12-27T12:32:17Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1772,6 +1772,10 @@
     {
       "t": "2026-10-01",
       "v": 42000.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 41800.0
     }
   ]
 }

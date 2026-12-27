@@ -3,7 +3,7 @@
   "name": "Federal government employment in Idaho",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:02:15Z",
+  "lastUpdated": "2026-12-27T12:31:55Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,6 +1771,10 @@
     },
     {
       "t": "2026-10-01",
+      "v": 13500.0
+    },
+    {
+      "t": "2026-11-01",
       "v": 13500.0
     }
   ]

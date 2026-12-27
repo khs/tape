@@ -3,7 +3,7 @@
   "name": "North Dakota government employment, total",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T11:57:30Z",
+  "lastUpdated": "2026-12-27T12:30:30Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 86400.0
+      "v": 86600.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 86600.0
     }
   ]
 }

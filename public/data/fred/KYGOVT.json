@@ -3,7 +3,7 @@
   "name": "Kentucky government employment, total",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T11:54:48Z",
+  "lastUpdated": "2026-12-27T12:29:52Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 314900.0
+      "v": 315400.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 315600.0
     }
   ]
 }

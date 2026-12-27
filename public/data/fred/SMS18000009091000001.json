@@ -3,7 +3,7 @@
   "name": "Federal government employment in Indiana",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:02:35Z",
+  "lastUpdated": "2026-12-27T12:32:01Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 37300.0
+      "v": 37400.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 37500.0
     }
   ]
 }

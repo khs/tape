@@ -3,7 +3,7 @@
   "name": "Single-family mortgage delinquency rate",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-12-20T12:35:43Z",
+  "lastUpdated": "2026-12-27T12:41:40Z",
   "points": [
     {
       "t": "1991-01-01",

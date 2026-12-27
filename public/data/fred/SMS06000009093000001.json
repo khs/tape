@@ -3,7 +3,7 @@
   "name": "Local government employment in California",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:17:14Z",
+  "lastUpdated": "2026-12-27T12:36:29Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 1883400.0
+      "v": 1879600.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 1886400.0
     }
   ]
 }

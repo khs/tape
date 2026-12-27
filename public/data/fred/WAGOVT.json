@@ -3,7 +3,7 @@
   "name": "Washington government employment, total",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T11:59:36Z",
+  "lastUpdated": "2026-12-27T12:31:07Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 608000.0
+      "v": 607900.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 608100.0
     }
   ]
 }

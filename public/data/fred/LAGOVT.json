@@ -3,7 +3,7 @@
   "name": "Louisiana government employment, total",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T11:54:57Z",
+  "lastUpdated": "2026-12-27T12:29:53Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 326400.0
+      "v": 326500.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 326600.0
     }
   ]
 }

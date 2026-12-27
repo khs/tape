@@ -3,7 +3,7 @@
   "name": "Federal debt held by the public, % of GDP",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-12-20T11:34:38Z",
+  "lastUpdated": "2026-12-27T12:24:12Z",
   "points": [
     {
       "t": "1966-01-01",
@@ -972,6 +972,10 @@
     {
       "t": "2026-04-01",
       "v": 121.18773
+    },
+    {
+      "t": "2026-07-01",
+      "v": 121.48319
     }
   ]
 }

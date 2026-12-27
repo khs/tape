@@ -3,7 +3,7 @@
   "name": "Local government employment in North Dakota",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:21:53Z",
+  "lastUpdated": "2026-12-27T12:37:52Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 54500.0
+      "v": 54600.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 54800.0
     }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "West Virginia government employment, total",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T11:59:45Z",
+  "lastUpdated": "2026-12-27T12:31:09Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,6 +1771,10 @@
     },
     {
       "t": "2026-10-01",
+      "v": 147300.0
+    },
+    {
+      "t": "2026-11-01",
       "v": 147100.0
     }
   ]

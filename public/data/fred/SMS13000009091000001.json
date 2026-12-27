@@ -3,7 +3,7 @@
   "name": "Federal government employment in Georgia",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:01:55Z",
+  "lastUpdated": "2026-12-27T12:31:51Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 101300.0
+      "v": 101400.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 100700.0
     }
   ]
 }

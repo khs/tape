@@ -3,7 +3,7 @@
   "name": "State government employment in Ohio",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:14:02Z",
+  "lastUpdated": "2026-12-27T12:35:29Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 176400.0
+      "v": 176500.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 176600.0
     }
   ]
 }

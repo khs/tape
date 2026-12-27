@@ -3,7 +3,7 @@
   "name": "state_solar_la",
   "kind": "timeseries",
   "unit": "TWh",
-  "lastUpdated": "2026-12-20T12:58:19Z",
+  "lastUpdated": "2026-12-27T12:55:31Z",
   "points": [
     {
       "t": "2017-12-31",

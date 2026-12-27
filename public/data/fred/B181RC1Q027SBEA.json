@@ -3,7 +3,7 @@
   "name": "US agricultural exports",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-12-20T11:42:41Z",
+  "lastUpdated": "2026-12-27T12:26:23Z",
   "points": [
     {
       "t": "1967-01-01",
@@ -959,7 +959,7 @@
     },
     {
       "t": "2026-07-01",
-      "v": 192.799
+      "v": 193.001
     }
   ]
 }

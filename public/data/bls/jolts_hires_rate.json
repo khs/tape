@@ -3,7 +3,7 @@
   "name": "JOLTS: hires rate (total nonfarm)",
   "kind": "timeseries",
   "unit": "% of employment",
-  "lastUpdated": "2026-12-20T12:53:43Z",
+  "lastUpdated": "2026-12-27T12:48:00Z",
   "points": [
     {
       "t": "2000-12-15",

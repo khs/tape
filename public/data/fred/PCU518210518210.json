@@ -3,7 +3,7 @@
   "name": "PPI \u2014 Data processing, hosting & related services",
   "kind": "timeseries",
   "unit": "index (Dec 2009=100)",
-  "lastUpdated": "2026-12-20T11:41:28Z",
+  "lastUpdated": "2026-12-27T12:26:05Z",
   "points": [
     {
       "t": "2000-12-01",
@@ -1247,7 +1247,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 126.911
+      "v": 125.59
+    },
+    {
+      "t": "2026-11-01",
+      "v": 124.791
     }
   ]
 }

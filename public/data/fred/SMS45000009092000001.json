@@ -3,7 +3,7 @@
   "name": "State government employment in South Carolina",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:14:49Z",
+  "lastUpdated": "2026-12-27T12:35:45Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 123300.0
+      "v": 123100.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 122800.0
     }
   ]
 }

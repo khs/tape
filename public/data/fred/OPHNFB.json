@@ -3,7 +3,7 @@
   "name": "Nonfarm business: output per hour",
   "kind": "timeseries",
   "unit": "index 2017=100",
-  "lastUpdated": "2026-12-20T11:41:46Z",
+  "lastUpdated": "2026-12-27T12:26:10Z",
   "points": [
     {
       "t": "1947-01-01",

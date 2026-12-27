@@ -3,7 +3,7 @@
   "name": "Tennessee government employment, total",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T11:58:48Z",
+  "lastUpdated": "2026-12-27T12:30:53Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 461300.0
+      "v": 461500.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 462300.0
     }
   ]
 }

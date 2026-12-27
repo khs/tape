@@ -3,7 +3,7 @@
   "name": "United Kingdom real GDP",
   "kind": "timeseries",
   "unit": "USD (constant 2015)",
-  "lastUpdated": "2026-12-20T12:53:33Z",
+  "lastUpdated": "2026-12-27T12:47:50Z",
   "points": [
     {
       "t": "1960-12-31",
@@ -367,6 +367,10 @@
     },
     {
       "t": "2026-12-20",
+      "v": 3362.5748057131
+    },
+    {
+      "t": "2026-12-27",
       "v": 3362.5748057131
     }
   ]

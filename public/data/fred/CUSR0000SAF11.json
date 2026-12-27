@@ -3,7 +3,7 @@
   "name": "CPI: Food at home",
   "kind": "timeseries",
   "unit": "index (1982-84=100)",
-  "lastUpdated": "2026-12-20T11:42:50Z",
+  "lastUpdated": "2026-12-27T12:26:25Z",
   "points": [
     {
       "t": "1952-01-01",

@@ -3,7 +3,7 @@
   "name": "Wyoming government employment, total",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:00:06Z",
+  "lastUpdated": "2026-12-27T12:31:16Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 71200.0
+      "v": 71300.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 71800.0
     }
   ]
 }

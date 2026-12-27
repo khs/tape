@@ -3,7 +3,7 @@
   "name": "Local government employment in Massachusetts",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:19:53Z",
+  "lastUpdated": "2026-12-27T12:37:14Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 297300.0
+      "v": 297700.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 298200.0
     }
   ]
 }

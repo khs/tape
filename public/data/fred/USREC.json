@@ -3,7 +3,7 @@
   "name": "NBER recession indicator",
   "kind": "timeseries",
   "unit": "binary",
-  "lastUpdated": "2026-12-20T11:36:43Z",
+  "lastUpdated": "2026-12-27T12:24:49Z",
   "points": [
     {
       "t": "1854-12-01",

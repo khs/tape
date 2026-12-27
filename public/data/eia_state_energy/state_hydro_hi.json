@@ -3,7 +3,7 @@
   "name": "state_hydro_hi",
   "kind": "timeseries",
   "unit": "TWh",
-  "lastUpdated": "2026-12-20T12:58:14Z",
+  "lastUpdated": "2026-12-27T12:55:28Z",
   "points": [
     {
       "t": "2001-12-31",

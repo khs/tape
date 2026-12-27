@@ -3,7 +3,7 @@
   "name": "state_wind_ne",
   "kind": "timeseries",
   "unit": "TWh",
-  "lastUpdated": "2026-12-20T12:58:24Z",
+  "lastUpdated": "2026-12-27T12:55:36Z",
   "points": [
     {
       "t": "2001-12-31",

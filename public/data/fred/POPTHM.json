@@ -3,7 +3,7 @@
   "name": "US population, all persons (monthly)",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T11:36:52Z",
+  "lastUpdated": "2026-12-27T12:24:52Z",
   "points": [
     {
       "t": "1959-01-01",
@@ -3260,6 +3260,10 @@
     {
       "t": "2026-10-01",
       "v": 343190000.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 343260000.0
     }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "US unemployment rate",
   "kind": "timeseries",
   "unit": "%",
-  "lastUpdated": "2026-12-20T11:23:48Z",
+  "lastUpdated": "2026-12-27T12:21:21Z",
   "points": [
     {
       "t": "1948-01-01",

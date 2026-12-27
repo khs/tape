@@ -3,7 +3,7 @@
   "name": "Federal receipts: excise taxes (taxes on production and imports)",
   "kind": "timeseries",
   "unit": "billions USD",
-  "lastUpdated": "2026-12-20T11:24:53Z",
+  "lastUpdated": "2026-12-27T12:21:37Z",
   "points": [
     {
       "t": "1959-01-01",
@@ -1087,7 +1087,7 @@
     },
     {
       "t": "2026-07-01",
-      "v": 105.464
+      "v": 105.58
     }
   ]
 }

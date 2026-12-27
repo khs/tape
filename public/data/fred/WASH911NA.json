@@ -3,7 +3,7 @@
   "name": "DC-metro nonfarm payroll employment",
   "kind": "timeseries",
   "unit": "count",
-  "lastUpdated": "2026-12-20T11:43:37Z",
+  "lastUpdated": "2026-12-27T12:26:38Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 3291600.0
+      "v": 3292100.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 3288700.0
     }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "State government employment in Arizona",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:08:48Z",
+  "lastUpdated": "2026-12-27T12:34:02Z",
   "points": [
     {
       "t": "1994-01-01",
@@ -1579,7 +1579,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 89000.0
+      "v": 88400.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 88200.0
     }
   ]
 }

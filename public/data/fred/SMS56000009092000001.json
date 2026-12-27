@@ -3,7 +3,7 @@
   "name": "State government employment in Wyoming",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:16:27Z",
+  "lastUpdated": "2026-12-27T12:36:17Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1771,7 +1771,11 @@
     },
     {
       "t": "2026-10-01",
-      "v": 15200.0
+      "v": 15400.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 15500.0
     }
   ]
 }

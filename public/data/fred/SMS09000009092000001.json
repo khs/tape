@@ -3,7 +3,7 @@
   "name": "State government employment in Connecticut",
   "kind": "timeseries",
   "unit": "people",
-  "lastUpdated": "2026-12-20T12:09:25Z",
+  "lastUpdated": "2026-12-27T12:34:13Z",
   "points": [
     {
       "t": "1990-01-01",
@@ -1772,6 +1772,10 @@
     {
       "t": "2026-10-01",
       "v": 74500.0
+    },
+    {
+      "t": "2026-11-01",
+      "v": 74700.0
     }
   ]
 }
